@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-19T04:59:50.030009Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-18T17:38:08.547200Z",
+      "mimetype": "application/json",
+      "name": "solutions9.json",
+      "path": "16-7-proof/fifteen/solutions9.json",
+      "size": 54906,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-19T04:59:50.029688Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-18T17:57:43.015640Z",
+      "mimetype": "text/x-python",
+      "name": "fifteen.py",
+      "path": "16-7-proof/fifteen/fifteen.py",
+      "size": 18706,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-19T04:59:50.029845Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-18T17:55:33.781699Z",
+      "mimetype": "application/json",
+      "name": "result.json",
+      "path": "16-7-proof/fifteen/result.json",
+      "size": 10082,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-19T04:59:50.030009Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-19T04:59:50.030009Z",
+  "mimetype": null,
+  "name": "fifteen",
+  "path": "16-7-proof/fifteen",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

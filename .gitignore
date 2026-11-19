@@ -1,0 +1,6 @@
+_contents/
+venv/
+.jupyterlite.doit.db*
+__pycache__/
+*.tar.bz2
+.cache/
