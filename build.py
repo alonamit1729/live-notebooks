@@ -14,8 +14,9 @@ Three adjustments to plain JupyterLite 0.8.7, all checked here:
     application/gzip (.gz) in the contents index, so they reach the kernel byte for byte.
   * The live copy of the notebook marks its code cells as trusted, so the saved figures
     (SVG) show before anything is run, and gets a first cell saying how to run it.
-Autosave is off (overrides.json): a visitor's runs are not stored, and every visit starts from
-the published notebook.
+overrides.json: autosave is off (a visitor's runs are not stored, and every visit starts from
+the published notebook), and the floating cell toolbar is hidden (it covered the text of the
+first cell).
 """
 import glob
 import json

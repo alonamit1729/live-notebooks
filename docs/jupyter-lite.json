@@ -405,6 +405,9 @@
       }
     },
     "settingsOverrides": {
+      "@jupyterlab/cell-toolbar-extension:plugin": {
+        "showToolbar": false
+      },
       "@jupyterlab/docmanager-extension:plugin": {
         "autosave": false
       }

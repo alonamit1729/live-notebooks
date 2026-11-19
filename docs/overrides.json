@@ -1,5 +1,8 @@
 {
   "@jupyterlab/docmanager-extension:plugin": {
     "autosave": false
+  },
+  "@jupyterlab/cell-toolbar-extension:plugin": {
+    "showToolbar": false
   }
 }
