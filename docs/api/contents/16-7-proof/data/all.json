@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-19T04:59:50.029325Z",
+      "created": "2026-12-04T22:20:42.165409Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-18T04:01:43.412384Z",
+      "last_modified": "2026-12-04T20:49:12Z",
       "mimetype": "application/json",
       "name": "solutions.json",
       "path": "16-7-proof/data/solutions.json",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-11-19T04:59:50.029169Z",
+      "created": "2026-12-04T22:20:42.165220Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-18T04:01:43.411732Z",
+      "last_modified": "2026-12-04T20:49:12Z",
       "mimetype": "application/json",
       "name": "L10.json",
       "path": "16-7-proof/data/L10.json",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-19T04:59:50.029325Z",
+  "created": "2026-12-04T22:20:42.165409Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-19T04:59:50.029325Z",
+  "last_modified": "2026-12-04T22:20:42.165409Z",
   "mimetype": null,
   "name": "data",
   "path": "16-7-proof/data",

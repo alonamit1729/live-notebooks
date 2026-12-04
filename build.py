@@ -1,8 +1,9 @@
 """Build the live-notebook site: JupyterLite with the Pyodide kernel (Python in the browser).
 
-    python3 build.py ../affinemess-applets [--pyodide pyodide-314.0.6.tar.bz2]
+    python3 build.py ../planar-distance-sets [--pyodide pyodide-314.0.6.tar.bz2]
 
-reads the notebook and its support files from the affinemess-applets checkout and writes the
+reads the notebook and its support files from a checkout of alonamit1729/planar-distance-sets
+(until 4 Dec 2026 they were in affinemess-applets/tools/16-7-proof) and writes the
 static site to docs/ (served by GitHub Pages).  --pyodide bundles a local Pyodide distribution
 (only for testing offline; the published site loads Pyodide from its CDN).
 
@@ -30,8 +31,8 @@ OUT = os.path.join(HERE, "docs")
 CONTENTS = os.path.join(HERE, "_contents")
 
 NOTEBOOKS = {
-    # folder in the site: (folder in affinemess-applets, notebook, files and folders to copy)
-    "16-7-proof": ("tools/16-7-proof", "two-shapes.ipynb", [
+    # folder in the site: (folder in planar-distance-sets, notebook, files and folders to copy)
+    "16-7-proof": ("seven-distances", "two-shapes.ipynb", [
         "fewdist.py", "figures.py", "data/L10.json", "data/solutions.json",
         "certificates/check.py", "certificates/generate.py", "certificates/summary.json",
         "certificates/level5.jsonl", "certificates/level6_sample.jsonl.gz",
@@ -47,8 +48,8 @@ BANNER = {
         "To run it yourself: **Run ▸ Run All Cells**. The whole notebook takes about five "
         "minutes. Changes are not kept unless you save them (File ▸ Save); reloading the page "
         "starts again from the published notebook. The source is "
-        "[affinemess-applets/tools/16-7-proof]"
-        "(https://github.com/alonamit1729/affinemess-applets/tree/main/tools/16-7-proof)."),
+        "[planar-distance-sets/seven-distances]"
+        "(https://github.com/alonamit1729/planar-distance-sets/tree/main/seven-distances)."),
 }
 
 

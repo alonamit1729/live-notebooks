@@ -7,16 +7,17 @@ nothing runs on a server. Pyodide itself, with SymPy and mpmath, is loaded from 
 
 | link | notebook | source |
 |---|---|---|
-| `16-7-proof.html` | *Two shapes at the limit*: g(7) = 16, the two sixteen-point and sixteen fifteen-point seven-distance sets. Run All takes about five minutes in Chromium. | `affinemess-applets/tools/16-7-proof` |
+| `16-7-proof.html` | *Two shapes at the limit*: g(7) = 16, the two sixteen-point and sixteen fifteen-point seven-distance sets. Run All takes about five minutes in Chromium. | `planar-distance-sets/seven-distances` |
 
 ## Rebuilding
 
 The notebooks and their support files are copied from a checkout of
-`alonamit1729/affinemess-applets`; the site is rebuilt and committed when they change.
+`alonamit1729/planar-distance-sets` (before 4 Dec 2026: `affinemess-applets/tools/16-7-proof`); the site is
+rebuilt and committed when they change.
 
     python3 -m venv venv && . venv/bin/activate
     pip install -r requirements-build.txt
-    python3 build.py ../affinemess-applets            # writes docs/
+    python3 build.py ../planar-distance-sets          # writes docs/
 
 `build.py` explains the three adjustments it makes to plain JupyterLite (a file-type rule,
 MIME types for `.jsonl` and `.gz`, trusted cells and a first "how to run" cell in the live copy).
